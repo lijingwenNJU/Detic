@@ -1,0 +1,5 @@
+# ninja log v5
+1	1086	1756808849	/data/zxh/Detic/detic/GroundingDINO/build/temp.linux-x86_64-cpython-39/data/zxh/Detic/detic/GroundingDINO/groundingdino/models/GroundingDINO/csrc/cuda_version.o	a6548b14794d3a0f
+0	5939	1756808854	/data/zxh/Detic/detic/GroundingDINO/build/temp.linux-x86_64-cpython-39/data/zxh/Detic/detic/GroundingDINO/groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.o	f4a31d6c844f124f
+1	19460	1756808868	/data/zxh/Detic/detic/GroundingDINO/build/temp.linux-x86_64-cpython-39/data/zxh/Detic/detic/GroundingDINO/groundingdino/models/GroundingDINO/csrc/vision.o	c8e64cedb291cb34
+1	20624	1756808869	/data/zxh/Detic/detic/GroundingDINO/build/temp.linux-x86_64-cpython-39/data/zxh/Detic/detic/GroundingDINO/groundingdino/models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.o	f12fc5bd12b0b3ef

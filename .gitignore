@@ -1,0 +1,27 @@
+# 忽略 bert-base-uncased 模型文件
+bert-base-uncased/model.safetensors
+bert-base-uncased/pytorch_model.bin
+bert-base-uncased/model.onnx
+bert-base-uncased/rust_model.ot
+bert-base-uncased/flax_model.msgpack
+
+# 忽略 models 文件夹中的大型模型
+models/Detic_LCOCOI21k_CLIP_SwinB_896b32_4x_ft4x_max-size.pth
+models/BoxSup-C2_Lbase_CLIP_SwinB_896b32_4x.pth
+
+# 忽略 GroundingDINO 的预训练模型
+GroundingDINO/pretrained_models/groundingdino_swint_ogc.pth
+GroundingDINO/pretrained_models/sam_vit_h_4b8939.pth
+GroundingDINO/pretrained_models/sam_hq_vit_h.pth
+
+# 忽略 detic 的 clip 模型
+detic/clip_model/ViT-B-16.pt
+detic/clip_model/ViT-B-32.pt
+
+# 忽略 Depth_Anything_V2 模型
+Depth_Anything_V2/finetune_scannet_depthanythingv2.pth
+
+# 忽略 CLIP 的预训练模型
+CLIP/pretrain_models/ViT-B-16.pt
+CLIP/pretrain_models/ViT-B-32.pt
+
